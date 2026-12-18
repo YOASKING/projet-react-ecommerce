@@ -1,0 +1,14 @@
+{
+  "name": "projet-react-ecommerce",
+  "private": true,
+  "workspaces": ["front", "back"],
+  "scripts": {
+    "dev": "concurrently -n back,front -c blue,green \"npm run start --workspace=back\" \"npm run dev --workspace=front\"",
+    "dev:front": "npm run dev --workspace=front",
+    "dev:back": "npm run start --workspace=back",
+    "build": "npm run build --workspace=front"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

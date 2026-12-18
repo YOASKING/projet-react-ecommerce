@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+*/node_modules/
+
+# SQLite
+*.db
+*.db-journal
+
+# Production builds
+dist/
+*/dist/
+
+# Logs & temp
+*.log
+npm-debug.log*
+.sixth/
+.vscode/
+.vs/
